@@ -1,6 +1,6 @@
 **How to download videos from yotube** to computer without software? Surely this will be a question and a question for many users. Currently Youtube is the most popular and popular video network but not all users know all the gadgets and tricks when using. To help you today I would like to introduce you how to download videos on youtube machine without support to the software.  
 
-**Step 1**: Visit the [youtube video downloader](http://youtubemultidownloader.online). In the address bar of your website instead of "https: // www. "To" ss "and access the new address. VD: youtube address is youtube.com/watch?v=zon47XbSPIs you change to ssyoutube.com/watch?v=zon47XbSPIs and visit ssyoutube.com/watch?v=zon47XbSPIs  
+**Step 1**: Visit the youtube video to download. In the address bar of your website instead of "https//www "To" ss "and access the new address. VD: youtube address is youtube.com/watch?v=zon47XbSPIs you change to ssyoutube.com/watch?v=zon47XbSPIs and visit ssyoutube.com/watch?v=zon47XbSPIs  
 
 **Step 2**: You go to http://youtubemultidownloader.online website then you take the video link on youtube and paste into the download box and click on the word Download to show the video format you want to download.  
 
